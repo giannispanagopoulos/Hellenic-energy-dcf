@@ -1,5 +1,7 @@
 # HELLENiQ ENERGY (ELPE) – DCF Valuation
 
+**Live dashboard:** https://elpe-dcf.streamlit.app
+
 A discounted cash flow (DCF) valuation of HELLENiQ ENERGY Holdings (ELPE.AT), built in **Excel** (main model) and **Python** (data pull, own beta, sensitivity analysis, reverse DCF).
 
 > **Valuation date:** 20–21 December 2026 (share price 17.15 €, net debt as of 30 Sep 2026).
@@ -69,19 +71,22 @@ python/   dcf_model.py        reproduces the Excel DCF (matches to 8 decimals)
           calc_beta.py        own beta from weekly returns
           get_market_data.py  price and market cap from Yahoo Finance
           dump_model.py       exports model cells to a text file (debugging)
+          app.py              Streamlit dashboard (sliders, sensitivity table, reverse DCF)
 Data/     market data and the sensitivity table (csv)
 Charts/   value_vs_wacc.png
 Notes/    DCF_Notes.docx      methodology notes
+requirements.txt   Python dependencies (needed for the live dashboard)
 ```
 
 ## How to run
 
-Python 3 with `openpyxl`, `pandas` and `matplotlib` (plus the Yahoo Finance package used by `get_market_data.py`).
+Python 3 with `openpyxl`, `pandas` and `matplotlib` (plus `streamlit` for the dashboard, and the Yahoo Finance package used by `get_market_data.py`). Install the main dependencies with `py -m pip install -r requirements.txt`.
 
 ```
 py python/dcf_model.py        # checks Python = Excel value
 py python/sensitivity.py      # sensitivity table + chart
 py python/implied_wacc.py     # market-implied WACC and growth
+py -m streamlit run python/app.py
 ```
 
 The scripts read the saved values of `Excel/HelleniQ_DCF.xlsx`, so save the workbook in Excel before re-running after any change.
