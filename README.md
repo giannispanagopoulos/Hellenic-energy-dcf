@@ -17,7 +17,7 @@ A discounted cash flow (DCF) valuation of HELLENiQ ENERGY Holdings (ELPE.AT), bu
 
 With my assumptions the DCF gives 33.8 € per share versus 17.15 € on the market. The result is very sensitive to the WACC and to the cash flow forecast, so it should be read as "undervalued *under my assumptions*", not as proof that the stock is undervalued.
 
-Scenarios (only the benchmark refining margin changes): Bear 4.5 $/bbl → 19.78 €, Base 7.0 $/bbl → 33.77 €, Bull 10.0 $/bbl → 50.55 €.
+Scenarios (only the benchmark refining margin changes): Bear 4.5 USD/bbl → 19.78 €, Base 7.0 USD/bbl → 33.77 €, Bull 10.0 USD/bbl → 50.55 €.
 
 ## Key assumptions
 
@@ -53,7 +53,7 @@ So the market price is consistent with either a much higher discount rate or wit
 - The beta (0.79) and cost of equity (7.36%) look low for a cyclical refiner; the market-implied WACC is 8.93%.
 - CapEx falling from 650 to 430 €m is my own assumption (not company guidance) while EBITDA stays flat, which lifts free cash flow.
 - Terminal value is 82% of EV (12.1x EBITDA 2032 vs ~6.0x for the market today).
-- The benchmark refining margin is held constant at 7 $/bbl; the company gap of 1.93 $/bbl comes from only 2023–2025.
+- The benchmark refining margin is held constant at 7 USD/bbl; the company gap of 1.93 USD/bbl comes from only 2023–2025.
 - Change in working capital is set to zero (it was a cash inflow of 147.5 €m in 2025 and 124.0 €m in 2024).
 - Statutory 22% tax; windfall taxes and the effective rate are not modelled.
 - Net debt at 30 Sep 2026 (leases excluded); Q4 2026 is ignored; constant WACC and book-value debt weights.
