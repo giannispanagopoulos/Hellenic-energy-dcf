@@ -1,6 +1,7 @@
+from pathlib import Path
 from openpyxl import load_workbook
 
-FILE = r"C:\Hellenic-energy-DCF\Excel\HelleniQ_DCF.xlsx"
+FILE = Path(__file__).resolve().parent.parent / "Excel" / "HelleniQ_DCF.xlsx"
 
 
 def load_inputs():
